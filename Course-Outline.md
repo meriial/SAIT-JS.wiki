@@ -2,13 +2,13 @@
 
 [[ Git ]]
 
+[[ Dom Objects ]]
+
 [[ Events ]]
 
 [[ jQuery ]]
 
 [[ Form Validation ]]
-
-[[ Dom Objects ]]
 
 [[ Cookies and Timers ]]
 
