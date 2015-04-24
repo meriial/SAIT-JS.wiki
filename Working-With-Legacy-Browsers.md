@@ -8,7 +8,6 @@ An excellent resource for determining the browser availability of different feat
 * Download a virtual image with IE8 from <https://www.modern.ie>
 * Browse to your XAMPP using IE8
 * Confirm that you can browse to your localhost in IE8
-
 * Download modernizr.js and add it to your Gulpfile concatenation script
 * Use modernizr to detect the use of the `hidden` attribute and if not available, add a `hidden` class that will `display:none` the element 
 
