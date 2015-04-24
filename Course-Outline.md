@@ -1,5 +1,3 @@
-[[ Getting Started ]]
-
 [[ Javascript Basics ]]
 
 [[ Git ]]
