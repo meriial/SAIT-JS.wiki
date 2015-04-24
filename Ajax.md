@@ -1,7 +1,7 @@
 ## Exercises
 
-* load a snippet of HTML from your server `onHover` using $.get()
-* submit data using $.post() `onClick`
+* load a snippet of HTML from your server `onHover` using `$.get()`
+* submit data using `$.post()` `onClick`
 
 ## Final Assignment Hand-In Component
 
