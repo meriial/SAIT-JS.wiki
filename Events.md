@@ -1,0 +1,15 @@
+## Videos
+
+## Exercises
+
+* write an `onLoad` handler that alerts the user when the page loads
+* write an `onClick` handler that confirms that a user wants do something, and cancels the action if not
+* write an `onKeyPress` handler that logs the user's input
+* write an `onBlur` handler that writes html to the page
+* write an `onChange` handler that logs the new value of the input
+
+## Hand-In Assigment Component
+
+* write an `onUnload` handler that will confirm with the user that they want to leave a page only if the have made changes to a form element.
+* write an `onScroll` handler that will append HTML to the bottom of the page when the user scrolls close to the bottom
+* write an `onResize` handler that will log a message with the dimensions of the current window when the user resizes the window
