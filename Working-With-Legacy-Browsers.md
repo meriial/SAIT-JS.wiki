@@ -14,4 +14,5 @@ An excellent resource for determining the browser availability of different feat
 ## Final Assignment Hand-In Component
 
 * use Modernizr to check if a browser supports the ‘required’ attribute, and if it doesn’t write a function that mimics it
+* use Modernizr to check if the pattern attribute is supported and use it to validate a postal code, fallback to your javascript validation handler
 * use Modernizr to check if a browser supports the ‘date’ input and adds a datepicker (jQueryUI or Bootstrap) if it doesn't
