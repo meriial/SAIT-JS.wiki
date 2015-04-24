@@ -14,4 +14,4 @@
 * write an `onUnload` handler that will confirm with the user that they want to leave a page only if the have made changes to a form element.
 * write an `onScroll` handler that will append HTML to the bottom of the page when the user scrolls close to the bottom
 * write an `onResize` handler that will log a message with the dimensions of the current window when the user resizes the window
-* write an `onPlay` and `onPause` handler for a video element.
+* write an `onPlay` and `onPause` handler that log a message for a video element.
