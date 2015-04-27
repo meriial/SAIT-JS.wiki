@@ -10,8 +10,9 @@
 * Verify that your change appears on bitbucket.org
 * Make a change to your index.html file, commit and push
 * Verify that your change appears on bitbucket.org
+* Confirm with instructor that he has access to your repository
 
 ## Hand-In Assignment Component
 
-* Your final assignment will be submitted by sending me a link to your github repository
-* You must commit and push your changes at the end of every day
+* Your final assignment will be submitted creating a final commit with the message: "Final Commit", and sending me an email (cameron.falkenhagen@sait.ca) notifying me that you have done so
+* You must commit and push your changes at the end of every day. 
