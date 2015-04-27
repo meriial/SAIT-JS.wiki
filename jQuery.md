@@ -29,6 +29,8 @@
 
 ## Hand-In Assignment Component
 
+> put html in `final/jquery/index.html` and js in `final/jquery/jquery.js`
+
 * Rewrite your event code to use jQuery event handlers (be sure to commit your changes before starting this step)
 * All of your code should only execute within the jQuery `onLoad` handler
 * create a `ul` or `table` of items, each with a unique id attribute and a delete button. When the user clicks 'Delete', confirm that they are sure, and then fade out the item. When the fade out is complete, remove it. After removing it, log that the item with that id was removed.
