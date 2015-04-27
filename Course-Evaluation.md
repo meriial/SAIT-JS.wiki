@@ -92,16 +92,16 @@
 
 ### File Submission
 
-3 - Files are submitted to instructor by due date.
+3 - Final commit is made and an email sent to the instructor by due date.
 
-2 - Files are submitted within one week of due date.
+2 - Final commit is made and an email sent to the instructor within one week of due date.
 
-1 - Files are not submitted within one week of due date. Beyond one week of lateness, one mark will be subtracted per additional day that the file is late.
+1 - Neither final commit is made nor an email sent to the instructor within one week of due date. Beyond one week of lateness, one mark will be subtracted per additional day that the assignment is late.
 
-### File Naming
+### Git Repository Naming
 
-3 - Files are zipped into one file. Zip filename clearly indicates the course code, module/assignment name and student name.
+3 - Git repo is named WBDV-[student first name] and the instructor has at least read permission
 
-2 - Filename is not entirely clear on the required information.
+2 - Git repo is named something else
 
-1 - Filename has none of the required information.
+1 - Instructor does not have access to the repository by the due date
