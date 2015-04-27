@@ -49,7 +49,7 @@
 
 ## Hand-In Assignment Component
 
-> put html in `basics.html` and js in `basics.js`
+> put html in `final/basics/index.html` and js in `final/basics/basics.js`
 
 * write a function called 'superArrayLoop()' that takes two arguments: an array and a function. When called, the function will execute for each element in the array.
 * write a function called 'superObjectLoop()' that is mostly the same as 'superArrayLoop()' above, but takes an array of objects
