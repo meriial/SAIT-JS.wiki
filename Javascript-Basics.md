@@ -46,6 +46,7 @@
 
 * define an car object with both properties and methods using object literal notation. Create a method named 'describe()' that logs something about the object's properties
 * do the same thing using constructor notation
+* write a for-in loop to iterate over the object's properties and log them
 
 ## Hand-In Assignment Component
 
