@@ -8,6 +8,8 @@
 
 ## Final Assignment Hand-In Component
 
+> put html in `final/plugins/index.html` and js in `final/plugins/plugins.js`
+
 * find, install and configure a mobile-friendly carousel plugin to display 5 images
 * create a jQuery plugin that formats a number in a text as money ('$1,000,000.00') onBlur
 * be sure to concatenate it to your `main.js` in your Gulpfile
