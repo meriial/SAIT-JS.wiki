@@ -14,10 +14,19 @@
 * create a variable in the global scope
 * using Chrome Developer Tools, find the variable using the console
 * console.log the variable from a second script
+* concatenate a string to log a message
+* assign two numbers to variables and add them, log the result
+* convert the variables to strings, then add them
+* assign two numbers as string to variables and add them, log the result
+* convert the variables to numbers, then add them
 
 ### Arrays and Loops
 
 * create an array of inspirational quotes and log it using a for loop
+* add an additional quote _after_ you have created the above array
+* sort the above array
+* log the above array as a single string, using ', ' as 'glue'
+* `pop()` a value from the array. log the popped value and the remaining array
 * create an array of six different data types, loop through it and log the typeof to the console
 
 ### If Statements
