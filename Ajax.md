@@ -5,6 +5,8 @@
 
 ## Final Assignment Hand-In Component
 
+> put html in `final/ajax/index.html` and js in `final/ajax/ajax.js`
+
 * amend your add/delete list from before to retrieve html from a PHP script
 * when you load the page, use `$.get()` to `getAllItems.php`
 * when you add another element, send a `$.post()` to `addItem.php`
