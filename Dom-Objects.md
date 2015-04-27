@@ -37,7 +37,7 @@
 
 ## Final Assignment Hand-In Component
 
-* write a function that will take a `Date` object as a parameter and output a string in the format "January 3, 2015"
+* write a function that will take a `Date` object as a parameter and output a string in the format "Monday, January 3, 2015"
 * using dom objects, write a function that will change the background colour of all elements of a given tag (`p`,`li`, etc) to a given colour
 * using dom objects, write a function that will change the background colour of all elements with a given class to a random colour
 * append a new row (`<tr>`) to a `<table>` with 3 columns
