@@ -7,5 +7,6 @@
 
 ## Final Assignment Hand-In Component
 
-* found in `final/timers.html`
+> put html in `final/timers/index.html` and js in `final/timers/timers.js`
+
 * create a timer that starts on page load and when it finishes, redirect the user to a dummy logged-out page
