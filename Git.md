@@ -1,17 +1,15 @@
-## Videos
-
 ## Exercises
 
-* Create an account on GitHub
-* Create a new repository on Github with a README.txt
-* Download the GitHub client at <https://windows.github.com/> (for Windows)
-* Using the client, clone your repository into your `XAMPP/htdocs` folder
+* Create an account on BitBucket.org
+* Create a new repository on bitbucket
+* Under Settings > Access Management, add the user meriial
+* Download BitBuckets 'SourceTree' application
+* Using the client, clone your repository into your `XAMPP/htdocs/js` folder
 * Add an index.html file
 * Commit and push your change
-* Verify that your change appears on github.com
+* Verify that your change appears on bitbucket.org
 * Make a change to your index.html file, commit and push
-* Verify that your change appears on github.com
-* Email Cameron a link to your repository
+* Verify that your change appears on bitbucket.org
 
 ## Hand-In Assignment Component
 
