@@ -1,5 +1,11 @@
 ## Exercises
 
+### Getting Started
+
+* create an html page
+* use `console.log` to print something to the console. Use an inline `<script>` tag.
+* load the same script from an external javascript page
+
 ### Variables
 
 * create a variable in the global scope
