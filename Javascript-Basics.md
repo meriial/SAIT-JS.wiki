@@ -4,6 +4,9 @@
 
 * create an html page
 * use `console.log` to print something to the console. Use an inline `<script>` tag.
+* use `alert()` to display a message to the user
+* use `confirm()` to display a yes/no prompt to the user
+* use `prompt()` to solicit input from the user and log it to the console
 * load the same script from an external javascript page
 
 ### Variables
