@@ -24,11 +24,11 @@
 
 * create an 'Are you sure?' dialog that prints out a different message depending on the response
 * create a 'What is your name?' dialog that takes what the user entered and logs a greeting
+* create a 'What is your sign?' dialog that alerts a simple horoscope message using a switch statement
 
 ### Functions
 
-* define a function that will write text to both the browser and the console
-* define a variable inside a function, create a breakpoint, and find it in Chrome Dev Tools
+* define a function that will log text to the console
 
 ### Objects
 
