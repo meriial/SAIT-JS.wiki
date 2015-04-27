@@ -15,6 +15,7 @@
 ### document
 
 * write to the main document
+* log `document.forms`, `document.images`, `document.anchors`
 * get an array of all the `<p>` tags on the page
 * write a loop that will iterate over each found element and display its classes in the format "class1, class2, class3, ..."
 
@@ -34,3 +35,4 @@ The final assignment component needs to be committed and pushed by the morning a
 * write a function that will take a `Date` object as a parameter and output a string in the format "January 3, 2015"
 * using dom objects, write a function that will change the background colour of all elements of a given tag (`p`,`li`, etc) to a given colour
 * using dom objects, write a function that will change the background colour of all elements with a given class to a random colour
+* append content to a `<ul>` list
