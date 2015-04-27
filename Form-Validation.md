@@ -2,7 +2,7 @@
 
 * create a function that fires 'onSubmit' for a form
 * create a function that tests if a text input is empty
-* create a function that tests if a text input matches a certain regular expression
+* create a function that tests if a text input matches a 'valid name' regular expression (first letter uppercase, all others lowercase, no spaces)
 
 ## Final Assignment Hand-In Component
 
