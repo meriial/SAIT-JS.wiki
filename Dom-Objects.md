@@ -12,13 +12,6 @@
 * change the `window.location.href` attribute
 * call window.location.reload() method
 
-### document
-
-* write to the main document
-* log `document.forms`, `document.images`, `document.anchors`
-* get an array of all the `<p>` tags on the page
-* write a loop that will iterate over each found element and display its classes in the format "class1, class2, class3, ..."
-
 ### Date
 
 * create a date and log it
@@ -28,6 +21,18 @@
 
 * use Math functions `random()` and `ceil()` to create a function that simulates rolling a six-sided die
 
+### Images
+
+* pre-load an image and confirm that it was loaded by inspecting the CDT Network Tab
+
+## document
+
+* write to the main document
+* log `document.forms`, `document.images`, `document.anchors`
+* get an array of all the `<p>` tags on the page
+* write a loop that will iterate over each found element and display its classes in the format "class1, class2, class3, ..."
+* create a new `li` element, add a text node, and append it to a `ul` element
+
 ## Final Assignment Hand-In Component
 
 The final assignment component needs to be committed and pushed by the morning after the day we covered it.
@@ -35,4 +40,4 @@ The final assignment component needs to be committed and pushed by the morning a
 * write a function that will take a `Date` object as a parameter and output a string in the format "January 3, 2015"
 * using dom objects, write a function that will change the background colour of all elements of a given tag (`p`,`li`, etc) to a given colour
 * using dom objects, write a function that will change the background colour of all elements with a given class to a random colour
-* append content to a `<ul>` list
+* append a new row (`<tr>`) to a `<table>` with 3 columns
