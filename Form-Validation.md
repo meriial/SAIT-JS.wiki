@@ -6,6 +6,8 @@
 
 ## Final Assignment Hand-In Component
 
+> put html in `final/forms/index.html` and js in `final/forms/forms.js`
+
 * create the following validation handlers: required, validPostalCode, validDate, validPassword
 * prevent a form from submitting unless all the fields validate
 * validate fields 'onBlur' as well as 'onSubmit'
