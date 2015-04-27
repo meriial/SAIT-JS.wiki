@@ -9,7 +9,7 @@
 
 ### Arrays and Loops
 
-* create an array of inspirational quotes and write it to the document using a for loop
+* create an array of inspirational quotes and log it using a for loop
 * create an array of six different data types, loop through it and log the typeof to the console
 
 ### If Statements
@@ -22,5 +22,9 @@
 * define a function that will write text to both the browser and the console
 * define a variable inside a function, create a breakpoint, and find it in Chrome Dev Tools
 
+### Objects
+
+* define an object with both properties and methods
+* call a method on the object that logs one of its properties
 
 ## Hand-In Assignment Component
