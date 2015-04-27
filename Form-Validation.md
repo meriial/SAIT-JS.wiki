@@ -1,9 +1,13 @@
 ## Exercises
 
+* create a function that fires 'onSubmit' for a form
+* create a function that tests if a text input is empty
+* create a function that tests if a text input matches a certain regular expression
 
 ## Final Assignment Hand-In Component
 
-* create the following validation handlers: required, validPostalCode, date
+* create the following validation handlers: required, validPostalCode, validDate, validPassword
 * prevent a form from submitting unless all the fields validate
-* add an error class to fields that don't validate
 * validate fields 'onBlur' as well as 'onSubmit'
+* add an error class to fields that don't validate
+* display a message, as the user types the password, that displays 'Weak', 'OK', 'Strong' depending on your criteria
