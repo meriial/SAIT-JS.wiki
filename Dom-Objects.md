@@ -1,12 +1,36 @@
 ## Exercises
 
-* log the dimensions of the `window` object
+### window
+
+* log the dimensions of the `window.screen` object
+* open another window and write to it
+* close the window that you opened using javascript
+* try closing a different window
+
+### window.location
+
 * change the `window.location.href` attribute
+* call window.location.reload() method
+
+### document
+
+* write to the main document
+* get an array of all the `<p>` tags on the page
+* write a loop that will iterate over each found element and display its classes in the format "class1, class2, class3, ..."
+
+### Date
+
+* create a date and log it
+* create a date that is exactly one day before today
+
+### Math
+
+* use Math functions `random()` and `ceil()` to create a function that simulates rolling a six-sided die
 
 ## Final Assignment Hand-In Component
 
 The final assignment component needs to be committed and pushed by the morning after the day we covered it.
 
-* write HTML to the page using `documentWrite()`
-* change the CSS of an element with javascript
-* find an element by class and then change the css
+* write a function that will take a `Date` object as a parameter and output a string in the format "January 3, 2015"
+* using dom objects, write a function that will change the background colour of all elements of a given tag (`p`,`li`, etc) to a given colour
+* using dom objects, write a function that will change the background colour of all elements with a given class to a random colour
