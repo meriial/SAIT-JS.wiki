@@ -41,4 +41,5 @@
 * using dom objects, write a function that will change the background colour of all elements of a given tag (`p`,`li`, etc) to a given colour
 * using dom objects, write a function that will change the background colour of all elements with a given class to a random colour
 * append a new row (`<tr>`) to a `<table>` with 3 columns
+* write a function that will take an element and a class as arguments, and will add the class if it already exists on the element, or remove it otherwise
 * write a function that will take an element in the page and generate a list in the console of all of its parents. (Watch out for infinite loops!)
