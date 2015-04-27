@@ -12,6 +12,14 @@
 * change the `window.location.href` attribute
 * call window.location.reload() method
 
+### document
+
+* write to the main document
+* log `document.forms`, `document.images`, `document.anchors`
+* get an array of all the `<p>` tags on the page
+* write a loop that will iterate over each found element and display its classes in the format "class1, class2, class3, ..."
+* create a new `li` element, add a text node, and append it to a `ul` element
+
 ### Date
 
 * create a date and log it
@@ -24,14 +32,6 @@
 ### Images
 
 * pre-load an image and confirm that it was loaded by inspecting the CDT Network Tab
-
-## document
-
-* write to the main document
-* log `document.forms`, `document.images`, `document.anchors`
-* get an array of all the `<p>` tags on the page
-* write a loop that will iterate over each found element and display its classes in the format "class1, class2, class3, ..."
-* create a new `li` element, add a text node, and append it to a `ul` element
 
 ## Final Assignment Hand-In Component
 
