@@ -12,9 +12,8 @@
 ### Variables
 
 * create a variable in the global scope
-* using Chrome Developer Tools, create a breakpoint and find the variable
-* console.log the variable
-* console.log the typeof the variable
+* using Chrome Developer Tools, find the variable using the console
+* console.log the variable from a second script
 
 ### Arrays and Loops
 
