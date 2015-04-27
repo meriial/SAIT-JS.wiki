@@ -4,8 +4,10 @@
 * install Bootstrap.js
 * create a modal dialog, tooltip, datepicker, tabbed content using jQueryUI
 * create a modal dialog, tooltip, datepicker, tabbed content using Bootstrap.js
+* create a custom jQuery plugin that reverses the contents of a text input onBlur
 
 ## Final Assignment Hand-In Component
 
 * find, install and configure a mobile-friendly carousel plugin to display 5 images
+* create a jQuery plugin that formats a number in a text as money ('$1,000,000.00') onBlur
 * be sure to concatenate it to your `main.js` in your Gulpfile
