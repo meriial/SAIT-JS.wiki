@@ -1,9 +1,9 @@
 ## Exercises
 
 * Create an account on BitBucket.org
-* Create a new repository on bitbucket
-* Under Settings > Access Management, add the user meriial
-* Download BitBuckets 'SourceTree' application
+* Create a new repository on bitbucket with the following naming scheme: WBDV-[student-first-name]
+* Under Settings > Access Management, add the user meriial (this is my bitbucket account)
+* Download BitBucket's 'SourceTree' application
 * Using the client, clone your repository into your `XAMPP/htdocs/js` folder
 * Add an index.html file
 * Commit and push your change
