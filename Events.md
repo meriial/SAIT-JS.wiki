@@ -1,5 +1,3 @@
-## Videos
-
 ## Exercises
 
 * write an `onLoad` handler that alerts the user when the page loads
