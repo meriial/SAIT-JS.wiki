@@ -10,7 +10,7 @@
 
 [[ Form Validation ]]
 
-[[ Cookies and Timers ]]
+[[ Local Storage and Timers ]]
 
 [[ Code Modularization ]]
 
