@@ -18,7 +18,7 @@
 
 ## Assignment Hand-In Component
 
-* all future javascript code should be refactored to live in appropriately named files with appropriate namespaces in a `/js` directory
-* your final scripts should all only use one javascript file: `final/unit/js/main.js`. Concatenate all required js into this file, include jQuery and any plugins
+* all future javascript code should be refactored to live in appropriately named files with appropriate namespaces in a `final/unit/js` directory
+* your final scripts should all only use one javascript file: `final/unit/main.js`. Concatenate all required js into this file, include jQuery and any plugins
 
 
