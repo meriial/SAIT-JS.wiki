@@ -1,3 +1,3 @@
 [[ Course Outline ]]
 
-[[ Course Assessment ]]
+[[ Course Evaluation ]]
