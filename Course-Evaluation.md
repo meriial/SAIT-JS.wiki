@@ -24,13 +24,11 @@
 
 1 - Never asks questions when stuck
 
-### Group Participation
+### Commits Code Regularly
 
-3 - Actively participates in classroom discussions
+1 mark for every day of the course with commits to the bitbucket repository
 
-2 - Passively participates in classroom discussions
 
-1 - Does not participate in classroom discussions
 
 ## Final Submitted Assignment Marking Rubric
 
