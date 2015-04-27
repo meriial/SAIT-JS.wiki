@@ -36,7 +36,7 @@
 ### Objects
 
 * define an car object with both properties and methods using object literal notation. Create a method named 'describe()' that logs something about the object's properties
-* define a car using constructor notation
+* do the same thing using constructor notation
 
 ## Hand-In Assignment Component
 
