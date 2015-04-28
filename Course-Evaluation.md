@@ -66,7 +66,7 @@
 
 ### Naming Standard
 
-3 - All functions, variables and classes are clearly and meaningfully named. All variables are namespaced.
+3 - All functions, variables and classes are clearly and meaningfully named. All variables and functions are namespaced.
 
 2 - Some functions, variables and classes do not have clear, meaningful names
 
