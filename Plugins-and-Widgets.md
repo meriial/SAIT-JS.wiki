@@ -13,3 +13,4 @@
 * find, install and configure a mobile-friendly carousel plugin to display 5 images
 * create a jQuery plugin that does the password field strength indicator from [[Form Validation]]
 * create a jQuery plugin that formats a number in a text as money ('$1,000,000.00') onBlur
+* create a jQuery plugin that will load images only if they are visible within the window. This should also handle scrolling.
