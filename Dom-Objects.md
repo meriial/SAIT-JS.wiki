@@ -10,17 +10,7 @@
 ### window.location
 
 * change the `window.location.href` attribute
-* call window.location.reload() method
-
-### document
-
-* write to the main document
-* log `document.forms`, `document.images`, `document.anchors`, `document.links`
-* get an array of all the `<p>` tags on the page
-* write a loop that will iterate over each found element and display its classes in the format "class1, class2, class3, ..."
-* write a loop that will iterate over each found element and change its innerHTML to something else
-* create a new `li` element, add a text node, and append it to a `ul` element
-* log the parent of the `li` element
+* find a method that will enable the browser to refresh
 
 ### Date
 
@@ -34,6 +24,16 @@
 ### Images
 
 * pre-load an image and confirm that it was loaded by inspecting the CDT Network Tab
+
+### document
+
+* write to the main document
+* log `document.forms`, `document.images`, `document.anchors`, `document.links`
+* get an array of all the `<p>` tags on the page
+* write a loop that will iterate over each found element and display its classes in the format "class1, class2, class3, ..."
+* write a loop that will iterate over each found element and change its innerHTML to something else
+* create a new `li` element, add a text node, and append it to a `ul` element
+* log the parent of the `li` element
 
 ## Final Assignment Hand-In Component
 
