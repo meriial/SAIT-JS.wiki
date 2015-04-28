@@ -41,6 +41,7 @@
 * write a function called 'add()' that will add two numbers
 * write a function called 'greet()' that takes a string as an argument and logs "Hello, [name]"
 * write a function called 'loop()' that takes an array as an argument and logs each item
+* write a function called 'executeFunction()' that takes a function as an argument and calls it when run
 
 ### Objects
 
