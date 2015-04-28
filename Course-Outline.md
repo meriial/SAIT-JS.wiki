@@ -1,6 +1,6 @@
-[[ Javascript Basics ]]
-
 [[ Git ]]
+
+[[ Javascript Basics ]]
 
 [[ Dom Objects ]]
 
