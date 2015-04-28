@@ -4,7 +4,7 @@
 
 ## Participation Rubric
 
-10 Marks Total x 2 = 20%
+15 Marks Total x 4/3 = 20%
 
 ### Attendance
 
