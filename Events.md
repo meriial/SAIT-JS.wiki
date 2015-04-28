@@ -3,7 +3,7 @@
 * write an `onLoad` handler that alerts the user when the page loads
 * write an `onClick` handler that confirms that a user wants do something, and cancels the action if not
 * write an `onKeyPress` handler that logs the user's input
-* write an `onBlur` handler that writes html to the page
+* write an `onBlur` handler that appends html to the input's parent
 * write an `onChange` handler that logs the new value of the input
 
 ## Hand-In Assigment Component
