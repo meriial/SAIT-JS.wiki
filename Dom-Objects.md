@@ -29,7 +29,7 @@
 
 * write to the main document
 * log `document.forms`, `document.images`, `document.anchors`, `document.links`
-* get an array of all the `<p>` tags on the page
+* get an array of all the `<p>` tags on the page (HINT: use CDT console — document.get...)
 * write a loop that will iterate over each found element and display its classes in the format "class1, class2, class3, ..."
 * write a loop that will iterate over each found element and change its innerHTML to something else
 * create a new `li` element, add a text node, and append it to a `ul` element
