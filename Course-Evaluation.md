@@ -24,7 +24,7 @@
 
 ### Commits Code Regularly
 
-1 mark for every day of the course with commits to the bitbucket repository
+1 mark for every day of the course with commits to the bitbucket repository. 9 total marks possible.
 
 
 
