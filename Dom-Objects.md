@@ -21,10 +21,6 @@
 
 * use Math functions `random()` and `ceil()` to create a function that simulates rolling a six-sided die
 
-### Images
-
-* pre-load an image and confirm that it was loaded by inspecting the CDT Network Tab
-
 ### document
 
 * write to the main document
