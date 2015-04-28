@@ -16,13 +16,11 @@
 
 ### Active Learning
 
-4 - Frequently assists classmates when they are stuck
+3 - Frequently assists classmates when they are stuck
 
-3 - Regularly asks questions when stuck
+2 - Regularly asks questions when stuck
 
-2 - Rarely asks questions when stuck
-
-1 - Never asks questions when stuck
+1 - Rarely asks questions when stuck
 
 ### Commits Code Regularly
 
