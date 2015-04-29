@@ -15,7 +15,8 @@
 * create a page that has a form with at least 3 inputs, as well a `ul` with at 3 `li` elements. Each `li` element should have a `ul` inside with another 3 `li`s.
 * create a button titled 'next' that will rotate through the following task
 * using `$().css()` to change a css style, select the following
-** the 2nd item in every _inner_ ul
+* - the 2nd item in every _inner_ ul
+* - the 3rd item in the first _inner_ ul
 
 ### Manipulating and Traversing
 
