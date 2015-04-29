@@ -25,11 +25,12 @@
 * toggle an `error` class `onClick` for the parent of a text input
 * use `$().each()` to add an `error` class to all `li`s of a `ul`
 * use `$().addClass()` to achieve the same effect
-* remove an item `onClick`
+* fade out and remove an item `onClick`
 
 ### Animating
 
 * fade out an item `onClick`
+* create 3 animations, each animating a different css property `onClick`. At least one animation should involve position.
 * add an item to a `ul` when you click an 'Add Button'
 
 ## Challenge Exercises
