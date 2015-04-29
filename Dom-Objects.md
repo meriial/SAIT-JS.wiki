@@ -26,7 +26,7 @@
 #### Inspecting
 
 * write to the main document
-* log `document.forms`, `document.images`, `document.anchors`, `document.links`
+* visit a website (Facebook? News Site?), open your console and log `document.forms`, `document.images`, `document.anchors`, `document.links`
 * get an array of all the `<p>` tags on the page (HINT: use CDT console — document.get...)
 * write a loop that will iterate over each found element and display its classes in the format "class1, class2, class3, ..."
 
