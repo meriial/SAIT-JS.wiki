@@ -40,6 +40,7 @@
 
 * prepend an `li` to the top of the list
 * write a function that will remove the 'nth' item in a list. It should take two arguments: 'n', and the 'ul' element
+* with javascript, add an iframe to your page and try to set its dimensions so that it fills the page, essentially 'replacing' the page. Set the iframe `src` to something interesting.
 
 ## Final Assignment Hand-In Component
 
