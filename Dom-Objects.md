@@ -31,6 +31,11 @@
 * create a new `li` element, add a text node, and append it to a `ul` element
 * log the parent of the `li` element
 
+## Challenge Exercises
+
+* prepend an `li` to the top of the list
+* write a function that will remove the 'nth' item in a list. It should take two arguments: 'n', and the 'ul' element
+
 ## Final Assignment Hand-In Component
 
 > put html in `final/dom/index.html` and js in `final/dom/dom.js`
