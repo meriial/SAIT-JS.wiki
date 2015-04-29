@@ -29,17 +29,22 @@
 * visit a few websites (Facebook? News Site?), open your console and log `document.forms`, `document.images`, `document.anchors`, `document.links`
 * get an array of all the `<p>` tags on the page (HINT: use CDT console — document.get...)
 * write a loop that will iterate over each found element and display its classes in the format "class1, class2, class3, ..."
+* log the parent of the `li` element
 
 #### Manipulating
 
 * write a loop that will iterate over each found element and change its innerHTML to something else
+* write a loop that will iterate over each found element and change a style property
+
+#### Creating
+
 * create a new `li` element, add a text node, and append it to a `ul` element
-* log the parent of the `li` element
 
 ## Challenge Exercises
 
 * prepend an `li` to the top of the list
 * write a function that will remove the 'nth' item in a list. It should take two arguments: 'n', and the 'ul' element
+* write a function that will animate a text element's font-size from 0 to n. You may need to use a timer. (Covered later, but you're keen, aren't you...?)
 * with javascript, add an iframe to your page and try to set its dimensions so that it fills the page, essentially 'replacing' the page. Set the iframe `src` to something interesting.
 
 ## Final Assignment Hand-In Component
