@@ -12,11 +12,12 @@
 
 ### Selecting
 
-* create a page that has a form with at least 3 inputs, as well a `ul` with at 3 `li` elements. Each `li` element should have a `ul` inside with another 3 `li`s.
-* create a button titled 'next' that will rotate through the following task
+* create a page that has a `ul` with at 3 `li` elements. Each `li` element should have a `ul` inside with another 3 `li`s.
 * using `$().css()` to change a css style, select the following
 * - the 2nd item in every _inner_ ul
 * - the 3rd item in the first _inner_ ul
+* - odd number items in the _outer_ ul
+* - demonstrate 5 additional selectors from <http://api.jquery.com/category/selectors/>. Create more html if necessary.
 
 ### Manipulating and Traversing
 
@@ -34,6 +35,8 @@
 ## Challenge Exercises
 
 * create a button that, when pressed, will disable all the elements in a form. When it's pressed again, the form will be re-enabled.
+* for the exercises on 'Selecting', create a button titled 'next' with an `onClick` handler that will rotate through each selection task, undoing the changes to the previous selection before applying them to the next
+
 
 ## Hand-In Assignment Component
 
