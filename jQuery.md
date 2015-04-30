@@ -4,11 +4,11 @@
 
 * load jQuery to your page
 * call your main script function from the jQuery onLoad event handler
-* re-implement your handlers from the 'Events' section using jQuery
+* re-implement your handlers (`onClick`, `onHover`, `onKeyPress`, `onBlur`, `onChange`) from the 'Events' section using jQuery
 
 ### Selecting
 
-* create a page that has a `ul` with at 3 `li` elements. Each `li` element should have a `ul` inside with another 3 `li`s.
+* use the `/kata/jquery/selecting.html` page from [this repo](https://github.com/meriial/SAIT-JS/blob/master/kata/jquery/selecting.html)
 * using `$().css()` to change a css style, select the following
 * - the 2nd item in every _inner_ ul
 * - the 3rd item in the first _inner_ ul
@@ -17,17 +17,17 @@
 
 ### Manipulating and Traversing
 
+* create a snippet of HTML with jQuery and insert it using the following methods: append, prepend, before, after 
 * toggle an `error` class `onClick` for a text input
 * toggle an `error` class `onClick` for the parent of a text input
 * use `$().each()` to add an `error` class to all `li`s of a `ul`
 * use `$().addClass()` to achieve the same effect
-* fade out and remove an item `onClick`
 
 ### Animating
 
-* fade out an item `onClick`
+* fade out and remove a `ul` item `onClick`
+* fade in an item to a `ul` when you click an 'Add Button'
 * create 3 animations, each animating a different css property `onClick`. At least one animation should involve position.
-* add an item to a `ul` when you click an 'Add Button'
 
 ### Other
 * use `$().on('click', ...) to achieve the same effect
