@@ -1,6 +1,6 @@
 ## Exercises
 
-* create a function that fires 'onSubmit' for a form
+* create a function that fires 'onSubmit' for a form and logs all of the inputs and their values
 * create a function that tests if a text input is empty
 * create a function that tests if a text input matches a 'valid name' regular expression (first letter uppercase, all others lowercase, no spaces)
 
