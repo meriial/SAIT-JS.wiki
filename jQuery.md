@@ -1,10 +1,15 @@
 ## Exercises
 
-### Events
+### Getting Started
 
 * load jQuery to your page
 * call your main script function from the jQuery onLoad event handler
+
+### Events
+
 * re-implement your handlers (`onClick`, `onHover`, `onKeyPress`, `onBlur`, `onChange`) from the 'Events' section using jQuery
+* use `$().on('click', ...) to achieve the same effect
+* implement an `onHover` handler that logs the position of the mouse
 
 ### Selecting
 
@@ -28,10 +33,6 @@
 * fade out and remove a `ul` item `onClick`
 * fade in an item to a `ul` when you click an 'Add Button'
 * create 3 animations, each animating a different css property `onClick`. At least one animation should involve position.
-
-### Other
-* use `$().on('click', ...) to achieve the same effect
-* implement an `onHover` handler that logs the position of the mouse
 
 ## Challenge Exercises
 
