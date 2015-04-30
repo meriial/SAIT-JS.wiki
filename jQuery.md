@@ -5,7 +5,7 @@
 * call a function defined in a file loaded _after_ this one
 * load jQuery to your page
 * create an `onLoad` handler, call a function that was defined in a file loaded _after_ this one from the handler
-* implement the following handlers from the 'Events' section using jQuery
+* re-implement the following handlers from the 'Events' section using jQuery
 * use `$().click()` to create a click handler
 * use `$().on('click', ...) to achieve the same effect
 * implement an `onHover` handler that logs the position of the mouse
