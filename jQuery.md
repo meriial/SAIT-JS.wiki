@@ -14,6 +14,12 @@
 * - odd number items in the _outer_ ul
 * - demonstrate 5 additional selectors from <http://api.jquery.com/category/selectors/>. Create more html if necessary.
 
+### Events
+
+* re-implement your handlers (`onClick`, `onHover`, `onKeyPress`, `onBlur`, `onChange`) from the 'Events' section using jQuery
+* use `$().on('click', ...) to achieve the same effect
+* implement an `onHover` handler that logs the position of the mouse
+
 ### Manipulating and Traversing
 
 * create a snippet of HTML with jQuery and insert it using the following methods: append, prepend, before, after 
@@ -27,12 +33,6 @@
 * fade out and remove a `ul` item `onClick`
 * fade in an item to a `ul` when you click an 'Add Button'
 * create 3 animations, each animating a different css property `onClick`. At least one animation should involve position.
-
-### Events
-
-* re-implement your handlers (`onClick`, `onHover`, `onKeyPress`, `onBlur`, `onChange`) from the 'Events' section using jQuery
-* use `$().on('click', ...) to achieve the same effect
-* implement an `onHover` handler that logs the position of the mouse
 
 ## Challenge Exercises
 
