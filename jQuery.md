@@ -5,12 +5,6 @@
 * load jQuery to your page, you can link to the CDN here: <https://code.jquery.com/>
 * call your main script function from the jQuery onLoad event handler
 
-### Events
-
-* re-implement your handlers (`onClick`, `onHover`, `onKeyPress`, `onBlur`, `onChange`) from the 'Events' section using jQuery
-* use `$().on('click', ...) to achieve the same effect
-* implement an `onHover` handler that logs the position of the mouse
-
 ### Selecting
 
 * use the `/kata/jquery/selecting.html` page from [this repo](https://github.com/meriial/SAIT-JS/blob/master/kata/jquery/selecting.html)
@@ -33,6 +27,12 @@
 * fade out and remove a `ul` item `onClick`
 * fade in an item to a `ul` when you click an 'Add Button'
 * create 3 animations, each animating a different css property `onClick`. At least one animation should involve position.
+
+### Events
+
+* re-implement your handlers (`onClick`, `onHover`, `onKeyPress`, `onBlur`, `onChange`) from the 'Events' section using jQuery
+* use `$().on('click', ...) to achieve the same effect
+* implement an `onHover` handler that logs the position of the mouse
 
 ## Challenge Exercises
 
