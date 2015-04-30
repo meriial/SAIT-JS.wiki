@@ -2,13 +2,9 @@
 
 ### Events
 
-* call a function defined in a file loaded _after_ this one
 * load jQuery to your page
-* create an `onLoad` handler, call a function that was defined in a file loaded _after_ this one from the handler
-* re-implement the following handlers from the 'Events' section using jQuery
-* use `$().click()` to create a click handler
-* use `$().on('click', ...) to achieve the same effect
-* implement an `onHover` handler that logs the position of the mouse
+* call your main script function from the jQuery onLoad event handler
+* re-implement your handlers from the 'Events' section using jQuery
 
 ### Selecting
 
@@ -32,6 +28,10 @@
 * fade out an item `onClick`
 * create 3 animations, each animating a different css property `onClick`. At least one animation should involve position.
 * add an item to a `ul` when you click an 'Add Button'
+
+### Other
+* use `$().on('click', ...) to achieve the same effect
+* implement an `onHover` handler that logs the position of the mouse
 
 ## Challenge Exercises
 
