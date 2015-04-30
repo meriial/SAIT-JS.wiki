@@ -2,7 +2,7 @@
 
 ### Getting Started
 
-* load jQuery to your page
+* load jQuery to your page, you can link to the CDN here: <https://code.jquery.com/>
 * call your main script function from the jQuery onLoad event handler
 
 ### Events
