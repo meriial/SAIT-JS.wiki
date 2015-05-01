@@ -17,7 +17,7 @@
 ### Manipulating and Traversing
 
 * starting at some point in your HTML, use 5 different traversal methods found here: <http://api.jquery.com/category/traversing/> to familiarize yourself with the possibilities
-* in addition to changing your selection with `$().css()`, create a snippet of HTML with jQuery and insert it using the following methods: append, prepend, before, after. You can find more manipulation methods at <http://api.jquery.com/category/traversing/>
+* in addition to changing your selection with `$().css()`, create a snippet of HTML with jQuery and insert it using the following methods: append, prepend, before, after. You can find more manipulation methods at <http://api.jquery.com/category/manipulation/>
 * toggle an `error` class `onClick` for a text input
 * toggle an `error` class `onClick` for the parent of a text input
 * use `$().each()` to add an `error` class to all `li`s of a `ul`
