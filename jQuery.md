@@ -14,12 +14,6 @@
 * - odd number items in the _outer_ ul
 * - demonstrate 5 additional selectors from <http://api.jquery.com/category/selectors/>. Create more html if necessary.
 
-### Events
-
-* re-implement your handlers (`onClick`, `onHover`, `onKeyPress`, `onBlur`, `onChange`) from the 'Events' section using jQuery
-* use `$().on('click', ...) to achieve the same effect
-* implement an `onHover` handler that logs the position of the mouse
-
 ### Manipulating and Traversing
 
 * starting at some point in your HTML, use 5 different traversal methods found here: <http://api.jquery.com/category/traversing/> to familiarize yourself with the possibilities
@@ -28,6 +22,12 @@
 * toggle an `error` class `onClick` for the parent of a text input
 * use `$().each()` to add an `error` class to all `li`s of a `ul`
 * use `$().addClass()` to achieve the same effect
+
+### Events
+
+* re-implement your handlers (`onClick`, `onHover`, `onKeyPress`, `onBlur`, `onChange`) from the 'Events' section using jQuery
+* use `$().on('click', ...) to achieve the same effect
+* implement an `onHover` handler that logs the position of the mouse
 
 ### Animating
 
