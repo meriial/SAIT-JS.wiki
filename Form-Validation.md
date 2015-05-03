@@ -9,7 +9,7 @@
 
 > put html in `final/app/index.php` and js in `final/app/assets/validation.js`
 
-* create form with 3 text fields: 'account', 'tweet', 'created_date'
+* create form with 3 text fields: 'account', 'tweet', 'created_date' and a submit button
 * create a counter that displays the number of available characters remaining for tweets. (Tweets can have up to 140 characters.)
 * create the following validation handlers: required, validAccount (must start with '@', otherwise alphanumeric), validTweet (checks for length), validDate (format 'YYYY-MM-DD')
 * prevent a form from submitting unless all the fields validate
