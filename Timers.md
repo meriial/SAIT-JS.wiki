@@ -9,6 +9,9 @@
 
 ## Final Assignment Hand-In Component
 
-> put html in `final/app/index.php` and js in `final/app/assets/timers.js`
+> put html in `final/app/index.php` and timer functions in `final/app/assets/timers.js`. Your should call the function in `final/app/assets/app.js`.
 
-* create a countdown timer with format 'MM:SS' that starts on page load and when it finishes, alerts the user that they ran out of time. After completing the alert, reload the page. The countdown amount should be specified in seconds, and be easily configurable.
+* write a function that creates a countdown timer with format 'MM:SS' that starts on page load and when it finishes, alerts the user that they ran out of time. 
+* After completing the alert, reload the page. 
+* The countdown amount should be specified in seconds, and be easily configurable.
+* The timer should appear in the top right corner of the page (fixed position).
