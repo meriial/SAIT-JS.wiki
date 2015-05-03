@@ -10,7 +10,9 @@
 
 [[ Form Validation ]]
 
-[[ Local Storage and Timers ]]
+[[ Local Storage ]]
+
+[[ Timers ]]
 
 [[ Code Modularization ]]
 
