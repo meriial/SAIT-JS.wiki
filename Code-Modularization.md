@@ -20,6 +20,7 @@
 ## Assignment Hand-In Component
 
 * create a Gulpfile that will take all of your scripts in `final/app/assets` and concatenate them into a single file: `final/app/js/app.js`
+* install gulp-uglify and use it to minify _your_ scripts (not any vendor scripts)
 * also concatenate all your 'vendor' scripts (jQuery, anything downloaded, anything install via bower) into a single `final/app/js/vendor.js`
 
 
