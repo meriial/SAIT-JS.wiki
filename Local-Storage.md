@@ -8,9 +8,10 @@
 
 > put your HTML in `final/app/index.php` and your storage js in `final/app/assets/storage.js`. Your main 'business' logic should go in `final/app/assets/app.js`.
 
-* when the user successfully submits the form, store their response in an array of objects in local storage
-* display an updated list of all their tasks in a `<ul>` with a delete button
-* when the user deletes an item, it should be removed from the list _and_ from local storage
+* display a list of all stored tasks in a `<ul>`.
+* each task should have a delete button
+* when the user successfully submits the form, store their response in an array of objects in local storage and add it to the list (with an appropriate animation)
+* when the user deletes an item, it should be removed from the list _and_ from local storage, also with an appropriate animation
 
 ## Bonus Mark (1)
 
