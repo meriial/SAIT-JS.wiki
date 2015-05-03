@@ -17,6 +17,10 @@
 * use `bower install jquery` to install jQuery
 * add jQuery to Gulp script so that it gets concatenated
 
+## Extra Fun
+
+* use `npm install gulp-sass` to install sass, configure it to take an .scss file and process it to normal .css
+
 ## Assignment Hand-In Component
 
 * create a Gulpfile that will take all of your scripts in `final/app/assets` and concatenate them into a single file: `final/app/js/app.js`
