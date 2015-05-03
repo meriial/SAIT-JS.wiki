@@ -1,15 +1,21 @@
 ## Exercises
 
+* create a form with two text inputs, a checkbox and a dropdown (`<select>`)
 * create a function that fires 'onSubmit' for a form and logs all of the inputs and their values
-* create a function that tests if a text input is empty
+* create a function that tests if a text input is empty, and if the checkbox was checked
 * create a function that tests if a text input matches a 'valid name' regular expression (first letter uppercase, all others lowercase, no spaces)
 
 ## Final Assignment Hand-In Component
 
-> put html in `final/forms/index.html` and js in `final/forms/forms.js`
+> put html in `final/app/index.php` and js in `final/app/assets/validation.js`
 
-* create the following validation handlers: required, validPostalCode, validDate, validPassword
+* create form with 3 text fields: 'tweet', 'created_date'
+* create the following validation handlers: required, validTweet (checks for length), validDate (format 'YYYY-MM-DD')
 * prevent a form from submitting unless all the fields validate
 * validate fields 'onBlur' as well as 'onSubmit'
-* add an error class to fields that don't validate
+* wrap inputs in a 'form-group' div. Add an error class and message to fields that don't validate. 
+
+> put html in `final/app/password.php` and js in `final/app/assets/password.js`
+
+* create a password field
 * display a message, as the user types the password, that displays 'Weak', 'OK', 'Strong' depending on your criteria
