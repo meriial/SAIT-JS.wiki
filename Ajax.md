@@ -5,10 +5,13 @@
 
 ## Final Assignment Hand-In Component
 
-> put html in `final/ajax/index.html` and js in `final/ajax/ajax.js`
+> put html in `final/app/index.php` and ajax js in `final/app/assets/storage.js`
 
-* amend your add/delete list from before to retrieve html from a PHP script
-* when you load the page, use `$.get()` to `getAllItems.php`
-* when you add another element, send a `$.post()` to `addItem.php`
-* when you delete another element, send a `$.delete()` to `deleteItem.php`
-* when you scroll to the bottom of the page, load additional content from your server
+* create a boolean variable `var connected`
+* if connected is true...
+* - retrieve your list of tasks from the server (getTasks.php)
+* - save tasks to the server (saveTasks.php)
+* - delete tasks from the server (deleteTasks.php)
+* if connected is false...
+* - continue to use local storage from previous exercise
+
