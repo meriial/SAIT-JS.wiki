@@ -11,3 +11,8 @@
 * when the user successfully submits the form, store their response in an array of objects in local storage
 * display an updated list of all their tasks in a `<ul>` with a delete button
 * when the user deletes an item, it should be removed from the list _and_ from local storage
+
+## 1 Bonus Mark
+
+* add a 'complete' checkbox that, when checked, gives a special class (and styling) to completed tasks
+* store the 'complete' attribute along with other task attributes in local storage
