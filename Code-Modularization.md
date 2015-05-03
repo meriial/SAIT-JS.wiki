@@ -12,13 +12,14 @@
 
 ### Bower
 
-* install Bower
-* use `bower install jQuery` to install jQuery
+* install Bower (`npm install -g bower`)
+* create `bower.json` with `bower init`
+* use `bower install jquery` to install jQuery
 * add jQuery to Gulp script so that it gets concatenated
 
 ## Assignment Hand-In Component
 
-* all future javascript code should be refactored to live in appropriately named files with appropriate namespaces in a `final/unit/js` directory
-* your final scripts should all only use one javascript file: `final/unit/main.js`. Concatenate all required js into this file, include jQuery and any plugins
+* create a Gulpfile that will take all of your scripts in `final/app/assets` and concatenate them into a single file: `final/app/js/app.js`
+* also concatenate all your 'vendor' scripts (jQuery, anything downloaded, anything install via bower) into a single `final/app/js/vendor.js`
 
 
