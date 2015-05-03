@@ -16,9 +16,9 @@
 
 [[ Code Modularization ]]
 
-[[ Working With Legacy Browsers ]]
-
 [[ Ajax ]]
+
+[[ Working With Legacy Browsers ]]
 
 [[ Plugins and Widgets ]]
 
