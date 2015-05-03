@@ -9,9 +9,9 @@
 
 > put html in `final/app/index.php` and your validation functions in `final/app/assets/validation.js`. Your main 'business' logic should go in `final/app/assets/app.js`.
 
-* create form with 3 text fields: 'account', 'tweet', 'created_date' and a submit button
-* create a counter that displays the number of available characters remaining for tweets. (Tweets can have up to 140 characters.)
-* create the following validation handlers: required, validAccount (must start with '@', otherwise alphanumeric), validTweet (checks for length), validDate (format 'YYYY-MM-DD')
+* create form with 3 text fields: 'account', 'tast', 'due_date' and a submit button
+* create a counter that displays the number of available characters remaining for tasks. (Tasks can have up to 140 characters.)
+* create the following validation handlers: required, validAccount (must start with '@', otherwise alphanumeric), validTask (checks for length), validDate (format 'YYYY-MM-DD')
 * prevent a form from submitting unless all the fields validate
 * validate fields 'onBlur' as well as 'onSubmit'
 * wrap inputs in a 'form-group' div. Add an error class and message to fields that don't validate. 
