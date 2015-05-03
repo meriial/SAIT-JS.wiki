@@ -7,7 +7,7 @@
 
 ## Final Assignment Hand-In Component
 
-> put html in `final/app/index.php` and js in `final/app/assets/validation.js`
+> put html in `final/app/index.php` and your validation functions in `final/app/assets/validation.js`. Your main 'business' logic should go in `final/app/assets/app.js`.
 
 * create form with 3 text fields: 'account', 'tweet', 'created_date' and a submit button
 * create a counter that displays the number of available characters remaining for tweets. (Tweets can have up to 140 characters.)
