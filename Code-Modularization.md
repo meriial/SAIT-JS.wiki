@@ -27,5 +27,5 @@
 * also concatenate all your 'vendor' scripts (jQuery, anything downloaded, anything install via bower) into a single `final/app/js/vendor.js`
 * install gulp-uglify and use it to minify _your_ scripts (not any vendor scripts)
 * your `final/app/js` folder should now have two files: `main.js` and `vendor.js`
-
+* your final commit should _not_ include `node_modules` or `bower_components` directories. They should be in your .gitignore file
 
