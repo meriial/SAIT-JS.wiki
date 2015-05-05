@@ -10,8 +10,8 @@
 
 * display a list of all stored tasks in a `<ul>`.
 * each task should have a delete button
-* when the user successfully submits the form, store their response in an array of objects in local storage and add it to the list (with an appropriate animation)
-* when the user deletes an item, it should be removed from the list _and_ from local storage, also with an appropriate animation
+* when the user successfully submits the form, store their response in an array of objects in local storage and add it to the `<ul>` (with an appropriate animation)
+* when the user deletes an item, it should be removed from the `<ul>` _and_ from local storage, also with an appropriate animation
 
 ## Bonus Mark (1)
 
