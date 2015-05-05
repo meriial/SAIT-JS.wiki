@@ -4,8 +4,7 @@
 * create a 'raw' XMLHttpRequest that fetches the snippet and appends the response to the current page
 * using jQuery, append the snippet to a `<ul>`
 * create a PHP script that will take a string as a $_POST variable and reverse it. Create a javascript function that will take the text of an element, send it to your PHP script, and replace the existing value with the return value.
-* load a snippet of HTML from your server `onHover` using `$.get()`
-* submit data using `$.post()` `onClick`
+* trigger your function with a button
 
 ## Final Assignment Hand-In Component
 
