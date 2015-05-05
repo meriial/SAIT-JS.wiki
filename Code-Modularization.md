@@ -6,6 +6,7 @@
 * install gulp globally (`npm install -g gulp`)
 * create a package.json file
 * install Gulp in your 'practice' folder (`npm install gulp`)
+* add node_modules to your .gitignore
 * create a Gulpfile.js file
 * create a gulp task that will copy files from `practice/app/assets` to `practice/app/js`
 * install gulp-concat
@@ -17,6 +18,7 @@
 * install Bower (`npm install -g bower`)
 * create `bower.json` with `bower init`
 * use `bower install jquery` to install jQuery
+* add bower_components to your .gitignore
 * add jQuery to Gulp script so that it gets copied to `practice/app/js`
 
 ## Assignment Hand-In Component
