@@ -21,8 +21,3 @@ Be sure to test out the server-side code before the end of the course.
 * - delete tasks from the server. Create a 'deleteTasks.php' to do this.
 * if connected is false...
 * - continue to use local storage from previous exercise
-
-Also...
-
-* create a PHP script that will accept a message in a $_POST variable and write it to a 'js.log' file
-* create a JS function that will take a message as an argument and 'hit' the server side script with it, thereby logging the message server-side
