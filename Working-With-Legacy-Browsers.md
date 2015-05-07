@@ -11,6 +11,6 @@ An excellent resource for determining the browser availability of different feat
 
 > put html in `final/app/index.html` and _final, concatenated_ js in `final/app/assets/modern.js`.
 
-* use Modernizr to check if a browser supports the ‘date’ input and adds a datepicker (jQueryUI or Bootstrap) if it doesn't
+* use Modernizr to check if a browser supports the ‘date’ input and adds a datepicker (jQueryUI or Bootstrap) if it doesn't. 
 
 
