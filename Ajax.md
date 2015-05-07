@@ -16,8 +16,8 @@ Be sure to test out the server-side code before the end of the course.
 
 * create a boolean variable `var connected`
 * if connected is true...
-* - retrieve your list of tasks from the server. Create a 'getTasks.php' to do this.
-* - save tasks to the server. Create a 'saveTasks.php' to do this.
-* - delete tasks from the server. Create a 'deleteTasks.php' to do this.
+* - retrieve your list of tasks from the server. Create a 'tasks.php?action=get' script to do this.
+* - save tasks to the server. Create a 'tasks.php?action=save&...' to do this.
+* - delete tasks from the server. Create a 'tasks.php?action=delete&...' to do this.
 * if connected is false...
 * - continue to use local storage from previous exercise
