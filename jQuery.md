@@ -49,5 +49,8 @@
 * All of your code should only execute within the jQuery `onLoad` handler
 * create a `ul` or `table` of items, each with a unique id attribute and a delete button. When the user clicks 'Delete', confirm that they are sure, and then fade out the item. When the fade out is complete, remove it. After removing it, log that the item with that id was removed.
 * create an 'Add' button at the bottom of your list, when clicked it will add another row of data to the list, using a `slideDown` effect. Make sure that the 'delete' button on these new rows still works.
+
+## Bonus Mark (1)
+
 * create a 'tooltip' function that displays an absolutely position div of content above any element with a 'tooltip' class when the user hovers above it. The content should come from the element's `data-tooltip` attribute.
 
