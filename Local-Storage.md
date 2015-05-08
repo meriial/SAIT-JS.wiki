@@ -6,7 +6,14 @@
 
 ## Final Hand-In Assignment Component
 
-> put your HTML in `final/app/index.php` and your storage js in `final/app/assets/storage.js`. Your main 'business' logic should go in `final/app/assets/app.js`.
+> put your HTML in `final/storage/index.php` and your js in `final/storage/storage.js`. 
+
+* calculate and display the hours elapsed since the user first visited the site.
+* you can use the code at <https://github.com/meriial/SAIT-JS/blob/master/kata/localStorage/date.js> and just complete the `hoursSinceFirstVisit()` function
+
+## Bonus Mark (1)
+
+> If you choose to do this, put your HTML in `final/app/index.php` and your storage js in `final/app/assets/storage.js`. Your main 'business' logic should go in `final/app/assets/app.js`.
 
 * display a list of all stored tasks in a `<ul>`.
 * each task should have a delete button
