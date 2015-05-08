@@ -16,8 +16,8 @@ Be sure to test out the server-side code before the end of the course.
 
 * - put a `sleep(5)` instruction in your `final/app/index.php` to simulate a slow connection
 * - retrieve your list of tasks from the server and display them in a `<ul>`. 
-* - Create a 'tasks.php?action=get' script to do this.
+* - Create a 'tasks/index.php?action=get' script to do this.
 * - When the user successfully submits their form, save tasks to the server and add the task to the `<ul>`, without refreshing the page. 
-* - Create a 'tasks.php?action=save&...' to do this.
+* - Create a 'tasks/index.php?action=save&...' to do this.
 * - For each `<li>` create a delete button. When clicked the item is removed from the `<ul>` and deleted on the server.
-* - Create a 'tasks.php?action=delete&...' to do this.
+* - Create a 'tasks/index.php?action=delete&...' to do this.
