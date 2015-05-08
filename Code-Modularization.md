@@ -24,8 +24,5 @@
 ## Assignment Hand-In Component
 
 * create a Gulpfile that will take all of your scripts in `final/app/assets` and concatenate them into a single file: `final/app/js/main.js`
-* also concatenate all your 'vendor' scripts (jQuery, anything downloaded, anything install via bower) into a single `final/app/js/vendor.js`
-* install gulp-uglify and use it to minify _your_ scripts (not any vendor scripts)
-* your `final/app/js` folder should now have two files: `main.js` and `vendor.js`
-* your final commit should _not_ include `node_modules` or `bower_components` directories. They should be in your .gitignore file
-
+* install gulp-uglify and use it to minify _your_ scripts
+* your `final/app/js` folder should now contain `main.js` and any vendor (jQuery, etc) javascript files
