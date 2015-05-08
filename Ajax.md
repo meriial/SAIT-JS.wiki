@@ -8,16 +8,16 @@
 
 ## Final Assignment Hand-In Component
 
-> put html in `final/app/index.php` and ajax functions in `final/app/assets/storage.js`
+> put html in `final/app/index.php` and ajax functions in `final/app/assets/storage.js`. Your ajax 'endpoint' should be in `final/app/tasks/index.php` along with your `tasksDb.php`.
 
-You can find server-side code to manage tasks here: <https://github.com/meriial/SAIT-JS/blob/master/kata/ajax/tasks/tasksDb.php>. You will still need to create an 'endpoint'. Recall the example from class, here: sait-cameron -> practice -> app -> tweets -> index.php 
+You can find server-side code to manage tasks here: <https://github.com/meriial/SAIT-JS/blob/master/kata/ajax/tasks/tasksDb.php>. You will still need to create an 'endpoint' and put it in `final/app/tasks/index.php`. Recall the example from class, in [my bitbucket repository](): sait-cameron -> practice -> app -> tweets -> index.php 
 
 Be sure to test out the server-side code before the end of the course.
 
-* create a boolean variable `var connected`
-* if connected is true...
-* - retrieve your list of tasks from the server. Create a 'tasks.php?action=get' script to do this.
-* - save tasks to the server. Create a 'tasks.php?action=save&...' to do this.
-* - delete tasks from the server. Create a 'tasks.php?action=delete&...' to do this.
-* if connected is false...
-* - continue to use local storage from previous exercise
+* - put a `sleep(5)` instruction in your `final/app/index.php` to simulate a slow connection
+* - retrieve your list of tasks from the server and display them in a `<ul>`. 
+* - Create a 'tasks.php?action=get' script to do this.
+* - When the user successfully submits their form, save tasks to the server and add the task to the `<ul>`, without refreshing the page. 
+* - Create a 'tasks.php?action=save&...' to do this.
+* - For each `<li>` create a delete button. When clicked the item is removed from the `<ul>` and deleted on the server.
+* - Create a 'tasks.php?action=delete&...' to do this.
