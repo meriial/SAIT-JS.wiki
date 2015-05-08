@@ -10,7 +10,7 @@
 
 > put html in `final/app/index.php` and ajax functions in `final/app/assets/storage.js`. Your ajax 'endpoint' should be in `final/app/tasks/index.php` along with your `tasksDb.php`.
 
-You can find server-side code to manage tasks here: <https://github.com/meriial/SAIT-JS/blob/master/kata/ajax/tasks/tasksDb.php>. You will still need to create an 'endpoint' and put it in `final/app/tasks/index.php`. Recall the example from class, in [my bitbucket repository](): sait-cameron -> practice -> app -> tweets -> index.php 
+You can find server-side code to manage tasks here: <https://github.com/meriial/SAIT-JS/blob/master/kata/ajax/tasks/tasksDb.php>. You will still need to create an 'endpoint' and put it in `final/app/tasks/index.php`. Recall the example from class, in [my bitbucket repository](https://bitbucket.org/cfalken/sait-cameron): sait-cameron -> practice -> app -> tweets -> index.php 
 
 Be sure to test out the server-side code before the end of the course.
 
